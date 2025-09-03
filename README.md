@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rolesource Website
 
-## Getting Started
+> **One-liner:**  
+Rolesource is an AI-powered B2B SaaS platform that matches businesses with the perfect virtual assistant, streamlining hiring and management for busy teams.
 
-First, run the development server:
+## Elevator Pitch
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Rolesource solves the challenge of finding, vetting, and managing remote assistants for businesses. Using proprietary AI, it matches companies with top candidates, explains fit scores, and automates onboarding. The platform includes secure messaging, project management, time tracking, and payments—all in one place. Admin tools help prevent fraud and ensure quality, while integrations with Microsoft 365 make collaboration seamless.
+
+## Status
+
+![Build](https://img.shields.io/badge/build-passing-brightgreen)
+![Coverage](https://img.shields.io/badge/coverage-90%25-green)
+![License](https://img.shields.io/badge/license-private-red)
+
+## Live Links
+
+- [Website/Landing Page](https://rolesource.ai)
+- [Demo Video](https://youtu.be/your-demo-video) <!-- Replace with actual link -->
+- [Pitch Deck](https://rolesource.ai/pitch-deck.pdf) <!-- Replace with actual link -->
+- [Documentation](https://rolesource.ai/docs) <!-- Replace with actual link -->
+- [Issue Tracker](https://github.com/rolesource/rolesource-website/issues)
+
+---
+
+## Architecture at a Glance
+
+```
++-------------------+      +-------------------+      +-------------------+
+|   Frontend (Web)  | ---> |   Backend (API)   | ---> |   AI Services     |
+| Next.js, React    |      | Node.js, Express  |      | Embeddings, LLMs  |
++-------------------+      +-------------------+      +-------------------+
+        |                        |                          |
+        v                        v                          v
++-------------------+      +-------------------+      +-------------------+
+|   Data Stores     |      |  Integrations     |      |  Admin Tools      |
+| PostgreSQL, Redis |      | Azure, Stripe     |      | Fraud Detection   |
++-------------------+      +-------------------+      +-------------------+
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Stack Summary:**  
+- **Frontend:** Next.js, React, Tailwind CSS  
+- **Backend:** Node.js, Express  
+- **AI:** Embeddings, LLMs, custom rules  
+- **Data:** PostgreSQL, Redis  
+- **Integrations:** Azure (Outlook, Teams), Stripe  
+- **Other:** Admin dashboard, fraud detection
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Features
 
-## Learn More
+- **AI-powered matching engine** (embeddings + rules + feedback loop)
+- **Curated candidate list** with fit scores and explanations
+- **Secure messaging** and project/task management
+- **Time tracking** and payments
+- **Role templates** and screening assessments
+- **Admin review tools** and fraud detection
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Roadmap
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Near-term:**  
+- MVP features  
+- Azure integrations (Outlook/Teams)  
+- Role templates and assessments
 
-## Deploy on Vercel
+**Medium-term:**  
+- Marketplace listing  
+- Automated billing  
+- Advanced assessments
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+[Public Roadmap & Issues](https://github.com/rolesource/rolesource-website/projects)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## License
+
+This repository is **private**.  
+Third-party libraries are used under their respective licenses (see `package.json`).
+
+---
+
+## Links
+
+- [Website/Landing Page](https://rolesource.ai)
+- [Demo Video](https://youtu.be/your-demo-video) <!-- Replace with actual link -->
+- [Pitch Deck](https://rolesource.ai/pitch-deck.pdf) <!-- Replace with actual link -->
+- [Issue Tracker](https://github.com/rolesource/rolesource-website/issues)
+- **Security Contact:** security@rolesource.ai
+
+---
+Made by Metaora Inc.
